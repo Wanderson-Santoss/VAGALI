@@ -55,9 +55,22 @@ MIDDLEWARE = [
 # -------------------------------------------------------------
 # CORS CONFIG (CORRETA)
 # -------------------------------------------------------------
+# CORS_ALLOWED_ORIGINS = [
+#     "http://localhost:5173",  # seu frontend
+# ]
+
 CORS_ALLOWED_ORIGINS = [
-    "http://localhost:5173",  # seu frontend
+    "https://seu-frontend.onrender.com",
+    "https://www.VAGALI.com.br",
+    "https://VAGALI.com.br",
 ]
+
+CSRF_TRUSTED_ORIGINS = [
+    "https://seu-frontend.onrender.com",
+    "https://www.VAGALI.com.br",
+    "https://VAGALI.com.br",
+]
+
 
 CORS_ALLOW_ALL_ORIGINS = False  # ❗ deixamos FALSE para segurança
 CORS_ALLOW_CREDENTIALS = True
